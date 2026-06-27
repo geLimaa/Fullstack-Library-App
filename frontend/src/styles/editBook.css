@@ -1,0 +1,51 @@
+.book-preview {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 14px;
+  border: 1px solid #e6e6e6;
+  min-width: 300px;
+  animation: fadeIn 0.25s ease;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.book-preview h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #111;
+  margin-bottom: 6px;
+}
+
+.book-preview p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #444;
+}
+
+.book-preview p + p {
+  margin-top: 6px;
+}
+
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.available {
+  background: #e8f8ee;
+  color: #1a7f37;
+}
+
+.borrowed {
+  background: #fde8e8;
+  color: #b42318;
+}

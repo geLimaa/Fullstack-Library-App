@@ -1,0 +1,29 @@
+### GET '/books' 
+GET http://localhost:5071/books
+
+### POST a book '/books'
+POST http://localhost:5071/books 
+Content-Type: application/json
+
+{
+  "title": "CUZINHO",
+  "author": "Limamei"
+}
+
+### PUT a book '/books/:id'
+PUT http://localhost:5071/books/4
+Content-Type: application/json
+
+{
+  "title": "ALALALAL",
+  "author": "chupacu"
+}
+
+### DELETE a book '/books/:id'
+DELETE http://localhost:5071/books/2
+
+### POST borrow a book '/books/:id/borrow'
+POST http://localhost:5071/books/7/borrow
+
+### POST return a book '/books/:id/return'
+POST http://localhost:5071/books/7/return
